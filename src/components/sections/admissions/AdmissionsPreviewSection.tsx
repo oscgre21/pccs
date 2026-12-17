@@ -4,6 +4,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslation } from '@/contexts/LanguageContext';
+import { WHATSAPP_URL } from '@/app/constant';
 
 interface AdmissionsPreviewSectionProps {
   className?: string;
@@ -73,7 +74,9 @@ export function AdmissionsPreviewSection({
                   </svg>
                 </Link>
                 <a
-                  href="tel:+1-809-917-7855"
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-full transition-all duration-300 hover:bg-white hover:text-pccs-primary"
                 >
                   <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
@@ -137,7 +140,9 @@ export function AdmissionsPreviewSection({
                 </svg>
               </Link>
               <a
-                href="tel:+1-809-917-7855"
+                href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 className="inline-flex items-center justify-center px-8 py-4 bg-pccs-tropical text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg"
               >
                 <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
@@ -189,7 +194,9 @@ export function AdmissionsPreviewSection({
                     </svg>
                   </Link>
                   <a
-                    href="tel:+1-809-917-7855"
+                    href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                     className="inline-flex items-center justify-center px-6 py-3 border-2 border-pccs-primary text-pccs-primary font-semibold rounded-full transition-all duration-300 hover:bg-pccs-primary hover:text-white"
                   >
                     <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">

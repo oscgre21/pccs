@@ -48,7 +48,7 @@ export default function PoliticaPrivacidadPage() {
         },
         {
           title: '10. Contacto',
-          content: 'Si tiene preguntas sobre esta Política de Privacidad o desea ejercer sus derechos, contáctenos:\n\nEmail: info@pccs.edu.do\nTeléfono: +1 (849) 855 1635\nDirección: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
+          content: 'Si tiene preguntas sobre esta Política de Privacidad o desea ejercer sus derechos, contáctenos:\n\nEmail: info@pccs.edu.do\nTeléfono: +1 849-855-1635\nDirección: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
         },
       ],
     },
@@ -94,7 +94,7 @@ export default function PoliticaPrivacidadPage() {
         },
         {
           title: '10. Contact',
-          content: 'If you have questions about this Privacy Policy or wish to exercise your rights, contact us:\n\nEmail: info@pccs.edu.do\nPhone: +1 (849) 855 1635\nAddress: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
+          content: 'If you have questions about this Privacy Policy or wish to exercise your rights, contact us:\n\nEmail: info@pccs.edu.do\nPhone: +1 849-855-1635\nAddress: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
         },
       ],
     },

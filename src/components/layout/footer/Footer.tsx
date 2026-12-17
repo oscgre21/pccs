@@ -113,7 +113,7 @@ export function Footer() {
                   href="tel:+18498551635"
                   className="text-white hover:text-purple-300 transition-colors"
                 >
-                  +1 (849) 855 1635
+                  +1 849-855-1635
                 </a>
               </div>
             </div>

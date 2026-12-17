@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { useTranslation } from '@/contexts/LanguageContext';
+import { BOOKING_URL, ADMISSION_FORM_URL, WHATSAPP_URL } from '@/app/constant';
 
 // Cambiar a true para volver a mostrar los botones de Solicitud de Beca y Consultas
 const SHOW_SCHOLARSHIP_AND_INQUIRIES = false;
@@ -74,7 +75,9 @@ export function AdmissionsSection({ className = '' }: AdmissionsSectionProps) {
               </a>
 
               <a
-                href="tel:+1-809-917-7855"
+                href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 className="inline-flex items-center justify-center px-8 py-4 font-bold rounded-full border-3 border-white transition-all duration-300 transform hover:scale-105 shadow-2xl text-white hover:bg-white hover:text-pccs-primary text-lg"
               >
                 <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
@@ -183,7 +186,7 @@ export function AdmissionsSection({ className = '' }: AdmissionsSectionProps) {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
                   {/* Agenda tu cita */}
                   <a
-                    href="https://wa.me/18498551635?text=Hola%20quiero%20agendar%20una%20cita"
+                    href={BOOKING_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center px-6 py-4 text-white font-semibold rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl bg-pccs-primary hover:bg-opacity-90"
@@ -196,7 +199,7 @@ export function AdmissionsSection({ className = '' }: AdmissionsSectionProps) {
 
                   {/* Formulario de Admisión */}
                   <a
-                    href="https://docs.google.com/forms/d/e/1FAIpQLSew3PwL6kkulsLr0Ayyfy36DuUxZhVI9arzjV1XA6zvWhuFqw/viewform?usp=header"
+                    href={ADMISSION_FORM_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center px-6 py-4 text-white font-semibold rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl bg-pccs-primary hover:bg-opacity-90"
@@ -247,7 +250,9 @@ export function AdmissionsSection({ className = '' }: AdmissionsSectionProps) {
                     {t.admissions.needHelp}
                   </p>
                   <a
-                    href="tel:+1-809-917-7855"
+                    href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                     className="inline-flex items-center justify-center px-6 py-3 font-semibold rounded-full border-2 transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl text-pccs-accent border-pccs-accent bg-pccs-white hover:bg-pccs-accent hover:text-pccs-white"
                   >
                     <svg className="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">

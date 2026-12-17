@@ -36,7 +36,7 @@ export default function PoliticaSeguridadPage() {
         },
         {
           title: '7. Qué Hacer en Caso de Problema',
-          content: 'Si sospecha de una transacción no autorizada o tiene problemas de seguridad:\n\n1. Contacte inmediatamente a su banco emisor\n2. Notifique a PCCS al +1 (849) 855 1635 o info@pccs.edu.do\n3. Guarde todos los comprobantes relacionados\n\nActuaremos de inmediato para investigar cualquier incidente.',
+          content: 'Si sospecha de una transacción no autorizada o tiene problemas de seguridad:\n\n1. Contacte inmediatamente a su banco emisor\n2. Notifique a PCCS al +1 849-855-1635 o info@pccs.edu.do\n3. Guarde todos los comprobantes relacionados\n\nActuaremos de inmediato para investigar cualquier incidente.',
         },
         {
           title: '8. Nunca Solicitamos Información Sensible',
@@ -44,7 +44,7 @@ export default function PoliticaSeguridadPage() {
         },
         {
           title: '9. Contacto',
-          content: 'Para preguntas sobre seguridad o reportar incidentes:\n\nEmail: info@pccs.edu.do\nTeléfono: +1 (849) 855 1635\nDirección: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
+          content: 'Para preguntas sobre seguridad o reportar incidentes:\n\nEmail: info@pccs.edu.do\nTeléfono: +1 849-855-1635\nDirección: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
         },
       ],
     },
@@ -78,7 +78,7 @@ export default function PoliticaSeguridadPage() {
         },
         {
           title: '7. What to Do in Case of a Problem',
-          content: 'If you suspect an unauthorized transaction or have security issues:\n\n1. Contact your issuing bank immediately\n2. Notify PCCS at +1 (849) 855 1635 or info@pccs.edu.do\n3. Keep all related receipts\n\nWe will act immediately to investigate any incident.',
+          content: 'If you suspect an unauthorized transaction or have security issues:\n\n1. Contact your issuing bank immediately\n2. Notify PCCS at +1 849-855-1635 or info@pccs.edu.do\n3. Keep all related receipts\n\nWe will act immediately to investigate any incident.',
         },
         {
           title: '8. We Never Request Sensitive Information',
@@ -86,7 +86,7 @@ export default function PoliticaSeguridadPage() {
         },
         {
           title: '9. Contact',
-          content: 'For security questions or to report incidents:\n\nEmail: info@pccs.edu.do\nPhone: +1 (849) 855 1635\nAddress: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
+          content: 'For security questions or to report incidents:\n\nEmail: info@pccs.edu.do\nPhone: +1 849-855-1635\nAddress: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
         },
       ],
     },

@@ -3,6 +3,7 @@
 import React from 'react';
 import Image from 'next/image';
 import { useTranslation } from '@/contexts/LanguageContext';
+import { WHATSAPP_URL } from '@/app/constant';
 
 interface AdmissionsHeroSectionProps {
   className?: string;
@@ -80,7 +81,9 @@ export function AdmissionsHeroSection({ className = '' }: AdmissionsHeroSectionP
                   </svg>
                 </button>
                 <a
-                  href="tel:+1-809-917-7855"
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center px-8 py-4 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl text-center focus:outline-none focus:ring-2 focus:ring-offset-2"
                   style={{ backgroundColor: '#2ECC40' }}
                   onMouseEnter={(e) => (e.target as HTMLElement).style.backgroundColor = '#26A235'}

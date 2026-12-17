@@ -44,7 +44,7 @@ export default function TerminosCondicionesPage() {
         },
         {
           title: '9. Contacto',
-          content: 'Si tiene alguna pregunta sobre estos Términos y Condiciones, puede contactarnos en:\n\nEmail: info@pccs.edu.do\nTeléfono: +1 (849) 855 1635\nDirección: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
+          content: 'Si tiene alguna pregunta sobre estos Términos y Condiciones, puede contactarnos en:\n\nEmail: info@pccs.edu.do\nTeléfono: +1 849-855-1635\nDirección: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
         },
       ],
     },
@@ -86,7 +86,7 @@ export default function TerminosCondicionesPage() {
         },
         {
           title: '9. Contact',
-          content: 'If you have any questions about these Terms and Conditions, you can contact us at:\n\nEmail: info@pccs.edu.do\nPhone: +1 (849) 855 1635\nAddress: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
+          content: 'If you have any questions about these Terms and Conditions, you can contact us at:\n\nEmail: info@pccs.edu.do\nPhone: +1 849-855-1635\nAddress: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
         },
       ],
     },

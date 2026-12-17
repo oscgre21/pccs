@@ -36,7 +36,7 @@ export default function ContactPage() {
                 href="tel:+18498551635"
                 className="text-blue-600 hover:text-blue-700 font-semibold text-lg"
               >
-                +1 (849) 855 1635
+                +1 849-855-1635
               </a>
             </div>
 

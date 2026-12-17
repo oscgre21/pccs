@@ -36,11 +36,11 @@ export default function PoliticaDevolucionesPage() {
         },
         {
           title: '7. Cancelaciones',
-          content: 'Si necesita cancelar un pago en proceso:\n\n• Contáctenos inmediatamente al +1 (849) 855 1635\n• Si el pago aún no ha sido procesado, podremos cancelarlo sin cargos\n• Una vez procesado el pago, aplica la política de reembolsos descrita anteriormente',
+          content: 'Si necesita cancelar un pago en proceso:\n\n• Contáctenos inmediatamente al +1 849-855-1635\n• Si el pago aún no ha sido procesado, podremos cancelarlo sin cargos\n• Una vez procesado el pago, aplica la política de reembolsos descrita anteriormente',
         },
         {
           title: '8. Contacto',
-          content: 'Para cualquier consulta sobre devoluciones o reembolsos:\n\nEmail: info@pccs.edu.do\nTeléfono: +1 (849) 855 1635\nHorario: Lunes a Viernes, 8:00 AM - 4:00 PM\nDirección: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
+          content: 'Para cualquier consulta sobre devoluciones o reembolsos:\n\nEmail: info@pccs.edu.do\nTeléfono: +1 849-855-1635\nHorario: Lunes a Viernes, 8:00 AM - 4:00 PM\nDirección: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
         },
       ],
     },
@@ -74,11 +74,11 @@ export default function PoliticaDevolucionesPage() {
         },
         {
           title: '7. Cancellations',
-          content: 'If you need to cancel a payment in progress:\n\n• Contact us immediately at +1 (849) 855 1635\n• If the payment has not yet been processed, we can cancel it without charges\n• Once the payment is processed, the refund policy described above applies',
+          content: 'If you need to cancel a payment in progress:\n\n• Contact us immediately at +1 849-855-1635\n• If the payment has not yet been processed, we can cancel it without charges\n• Once the payment is processed, the refund policy described above applies',
         },
         {
           title: '8. Contact',
-          content: 'For any inquiries about returns or refunds:\n\nEmail: info@pccs.edu.do\nPhone: +1 (849) 855 1635\nHours: Monday to Friday, 8:00 AM - 4:00 PM\nAddress: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
+          content: 'For any inquiries about returns or refunds:\n\nEmail: info@pccs.edu.do\nPhone: +1 849-855-1635\nHours: Monday to Friday, 8:00 AM - 4:00 PM\nAddress: Av. Barceló, Punta Cana, C. Edgar Allan Poe, No. 1',
         },
       ],
     },

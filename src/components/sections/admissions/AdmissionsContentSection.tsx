@@ -3,6 +3,7 @@
 import React from 'react';
 import Image from 'next/image';
 import { useTranslation } from '@/contexts/LanguageContext';
+import { BOOKING_URL, ADMISSION_FORM_URL, WHATSAPP_URL } from '@/app/constant';
 
 // Cambiar a true para volver a mostrar los botones de Solicitud de Beca y Consultas
 const SHOW_SCHOLARSHIP_AND_INQUIRIES = false;
@@ -109,7 +110,7 @@ export function AdmissionsContentSection({ className = '' }: AdmissionsContentSe
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
                   <a
-                    href="https://wa.me/18498551635?text=Hola%20quiero%20agendar%20una%20cita"
+                    href={BOOKING_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center px-4 py-3 text-white font-semibold rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl bg-pccs-primary hover:bg-opacity-90 text-sm lg:text-base"
@@ -121,7 +122,7 @@ export function AdmissionsContentSection({ className = '' }: AdmissionsContentSe
                   </a>
 
                   <a
-                    href="https://docs.google.com/forms/d/e/1FAIpQLSew3PwL6kkulsLr0Ayyfy36DuUxZhVI9arzjV1XA6zvWhuFqw/viewform?usp=header"
+                    href={ADMISSION_FORM_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center px-4 py-3 text-white font-semibold rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl bg-pccs-primary hover:bg-opacity-90 text-sm lg:text-base"
@@ -170,7 +171,9 @@ export function AdmissionsContentSection({ className = '' }: AdmissionsContentSe
                     {t.admissions.needHelp}
                   </p>
                   <a
-                    href="tel:+1-809-917-7855"
+                    href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                     className="inline-flex items-center justify-center px-6 py-3 font-semibold rounded-full border-2 transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl text-pccs-accent border-pccs-accent bg-pccs-white hover:bg-pccs-accent hover:text-pccs-white"
                   >
                     <svg className="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
