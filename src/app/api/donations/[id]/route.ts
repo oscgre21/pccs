@@ -28,12 +28,33 @@ export async function GET(
       );
     }
 
-    // Convert Decimal to number for JSON serialization
+    // Public endpoint: only return the fields the confirmation page needs.
+    // Never expose rawProviderResponse, status history or provider IDs here.
     const donationWithAmount = {
-      ...donation,
+      id: donation.id,
+      donorName: donation.donorName,
+      donorEmail: donation.donorEmail,
+      donorPhone: donation.donorPhone,
+      comment: donation.comment,
       amount: donation.amount ? parseFloat(donation.amount.toString()) : 0,
+      orderNumber: donation.orderNumber,
+      status: donation.status,
+      authorizationCode: donation.authorizationCode,
+      azulOrderId: donation.azulOrderId,
+      rrn: donation.rrn,
+      isoCode: donation.isoCode,
+      responseCode: donation.responseCode,
+      responseMessage: donation.responseMessage,
+      errorDescription: donation.errorDescription,
+      validationErrors: donation.validationErrors,
+      createdAt: donation.createdAt,
+      approvedAt: donation.approvedAt,
+      declinedAt: donation.declinedAt,
+      cancelledAt: donation.cancelledAt,
       donationType: donation.donationType ? {
-        ...donation.donationType,
+        id: donation.donationType.id,
+        name: donation.donationType.name,
+        description: donation.donationType.description,
         amount: donation.donationType.amount
           ? parseFloat(donation.donationType.amount.toString())
           : 0,
